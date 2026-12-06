@@ -1,0 +1,14 @@
+# Ejecutables
+*_bin
+*.exe
+*.o
+*.obj
+secuencial/secuencial
+openmp/openmp
+mpi/mpi
+cuda/cuda
+generador/generador
+
+# Datos y resultados (palabras.txt pesa ~74 MB; se regenera con el generador)
+palabras.txt
+resultados_*.txt
